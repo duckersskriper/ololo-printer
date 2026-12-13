@@ -544,6 +544,7 @@
       "netlist": "",
       "plot": "../../Фото платы/",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
